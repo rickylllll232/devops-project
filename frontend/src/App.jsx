@@ -5,7 +5,7 @@ function App() {
   const [name, setName] = useState('')
   const [category, setCategory] = useState('protein')
 
-  const API_URL = 'http://localhost:3000/api/foods'
+const API_URL = 'http://54.90.221.31:3000/api/foods'
 
   // Obtener alimentos
   const fetchFoods = async () => {
